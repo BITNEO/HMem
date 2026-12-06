@@ -1,0 +1,11 @@
+__pycache__/
+/.venv/
+/dataset/
+/results/
+/models/
+/third_party/
+.env
+.env.*
+*.key
+*.pem
+dashscope_key

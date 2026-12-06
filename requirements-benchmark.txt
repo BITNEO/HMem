@@ -1,0 +1,6 @@
+-r requirements.txt
+pandas>=2.2,<4
+requests>=2.32,<3
+sentence-transformers>=5,<6
+fastembed>=0.6,<1
+mem0ai @ git+https://github.com/mem0ai/mem0.git@70bc9e51d57fe005d02b7b6d81b56476bade3cb3
